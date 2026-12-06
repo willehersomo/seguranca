@@ -1,0 +1,18 @@
+# Arquivos-lixo root (resíduo de redirect do dd ao desligar o ASLR)
+/kernel
+/proc
+/sys
+/randomize_va_space
+
+# Binários compilados (recompile a partir do .c)
+buffer-overflow-shellcode/vuln
+layout-memoria/aula30
+*.o
+*.out
+a.out
+
+# Editor / ferramentas
+.vscode/
+.claude/
+.idea/
+*.swp

@@ -1,0 +1,6 @@
+version: '3'
+services:
+  spring4shell:
+    image: vulfocus/spring-core-rce-2022-03-29:latest
+    ports:
+      - "8080:8080"
